@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    // loremflickr redirects to flickr CDN — unoptimized lets the browser follow them directly
+    unoptimized: true,
+  },
 };
 
 export default nextConfig;
